@@ -1,0 +1,166 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.main{
+    height: auto;
+    width: 100%;
+    float: left;
+}
+
+.menu_icons li{
+    height:40px;
+    width:40px;
+    float: left;
+    border-radius:50%;
+    background-color: white;
+    color:green;
+    display: inline-block;
+    font-size:20px;
+    text-align: center !important;
+    margin-top:10px;
+    margin-left: 5px;
+}
+
+.menu_icons li i{
+    margin-top:10px;
+}
+
+.menu_icons{
+    margin-left: 55%;
+}
+.nav-link{
+    display: inline-block;
+    
+    font: bold;
+}
+.footer ul li{
+    margin-top: 10px;
+}
+.footer  ul li i{
+
+    
+}
+.footerpart{
+    height: 1px;
+    width: 100%;
+    background-color: white;
+    margin-top: -15px;
+}
+.footerpart a{
+    margin-top: 40px;
+}
+
+.about1{
+    height: 320px;
+    width: 100%;
+    float: left;
+    background-color: red;
+    background-image: url("img20.jpg");
+    background-size: 100% 100%;
+
+}
+
+
+
+
+.about1 img{
+    height: 320px;
+    width: 100%;
+    float: left;
+}
+
+.about1 h1{
+    color:white;
+    margin-top: 5%;
+    font-size: 400%;
+    margin-left: 25%;
+}
+
+.about1 p{
+    color: white;
+    margin-left: 42%;
+    margin-top: 3%;
+}
+
+.about2 img{
+    height: 200px;
+    width: 45%;
+    float: left;
+    margin-left: 5%;
+    margin-top: 12%;
+    border-radius: 20px;
+/*    border: 2px 2px black;*/
+
+}
+
+.about2 img{
+    height: 180px;
+    width: 45%;
+    float: left;
+    margin-left: 5%;
+    margin-top: 8%;
+
+}
+
+/*.facilities h3{
+    margin-top: 7%;
+}
+*/
+
+.card-body{
+    margin-top: 2%;
+    margin-left: 7%;
+/*    color: #43d426 ;*/
+}
+
+.card-foot{
+   height: 1px;
+   width: 25rem;
+   float: left;
+   margin-left: -13%;
+   margin-top: 5%;
+   background-color: #a4a6a5;
+/*   box-shadow: red;*/
+}
+
+
+/*.card-body1 h1{
+    margin-left: 15%;
+
+}*/
+
+.card{
+    float: left;
+box-shadow: 0px 0px 10px #aeb0af;
+}
+
+
+.book{
+    margin-top: 13%;
+}
+
+.book1{
+    height: 630px;
+    width: 50%;
+/*    background-color: red;*/
+    float: left;
+    margin-top: 13%;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
